@@ -1,0 +1,24 @@
+/* Фиксированная минимальная высота — чтобы структура была наглядной */
+.block-news    { min-height: 420px; }
+.block-post    { min-height: 110px; }
+.block-sidebar { min-height: 260px; }
+.block-banner  { min-height: 180px; }
+
+/* Ниже xl правая колонка и её внутренний .row «растворяются»:
+   баннер и боковая панель становятся прямыми элементами главной сетки.
+   Благодаря этому классы order-* могут поставить баннер на самый верх страницы. */
+@media (max-width: 1199.98px) {
+    .aside-wrap,
+    .aside-row {
+        display: contents;
+    }
+}
+
+/* Подсказка с текущим брейкпоинтом */
+.bp-badge {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    z-index: 1000;
+    font-size: 13px;
+}
